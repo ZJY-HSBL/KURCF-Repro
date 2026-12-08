@@ -10,11 +10,11 @@
 **English** | [简体中文](README.zh-CN.md) · [Original paper](https://doi.org/10.1038/s41598-025-96705-0) · [Raw benchmark JSON](benchmarks/) · [Methodology audit](docs/reproduction-notes.md)
 
 > [!IMPORTANT]
-> This is an **independent implementation**, not the authors' official source code. The two MovieLens experiments below are **real GitHub Actions smoke runs with small evaluation samples**, not the original paper's experimental partitions. The published performance improvements have **not** been independently established.
+> This is an **independent implementation**, not the authors' official source code. The initial MovieLens smoke runs use small evaluation samples, not the original paper's partitions. The published performance improvements have **not** been independently established.
 
 ## 1. Research overview
 
-This project studies **KUR-CF**, a user-based collaborative filtering method that combines (i) user–attribute scores, (ii) variance-weighted K-means user clustering, and (iii) a Pearson–Jaccard co-rating similarity. The goal is to reduce the neighborhood search space and model both rating agreement and overlap in rated items.
+KUR-CF clusters users with variance-weighted K-means on user–attribute scores, then uses Pearson–Jaccard similarity to select neighbors within the cluster. This repository reproduces the method and compares it on MovieLens.
 
 **Reference:** ShengShai Zhang, Shiping Chen, Xiaodong Yu and Shaowei Mei. *Research on collaborative filtering algorithm based on improved K-means algorithm for user attribute rating and co-rating*. **Scientific Reports**, 15, 19600 (2025). [DOI: 10.1038/s41598-025-96705-0](https://doi.org/10.1038/s41598-025-96705-0).
 
